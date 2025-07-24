@@ -1,2 +1,2 @@
-# [1.Project Overview](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Project-Overview)
-# [2.System Architecture](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Project-Overview)
+## [1.Project Overview](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Project-Overview)
+## [2.System Architecture](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Project-Overview)
