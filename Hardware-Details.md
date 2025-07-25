@@ -14,7 +14,7 @@ The system operates on low power and is designed for **outdoor conditions** with
 
 ### Sensor Selection and Comparison
 
-#### 🔍 Ultrasonic Sensors
+####  Ultrasonic Sensors
 
 | Model             | Waterproof | Range     | Power Consumption | Notes                                  |
 |------------------|------------|-----------|-------------------|----------------------------------------|
@@ -28,7 +28,7 @@ The system operates on low power and is designed for **outdoor conditions** with
 
 ---
 
-### 🌡️ Temperature Sensor
+###  Temperature Sensor
 
 | Model      | Range             | Accuracy | Waterproof | Notes                          |
 |------------|-------------------|----------|------------|--------------------------------|
@@ -56,7 +56,7 @@ The system operates on low power and is designed for **outdoor conditions** with
 
 ---
 
-### 🧠 Microcontroller Boards
+###  Microcontroller Boards
 
 | Model         | Cores     | Wireless           | GPIOs | Power     | Notes                            |
 |---------------|-----------|--------------------|-------|-----------|----------------------------------|
