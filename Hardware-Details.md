@@ -20,7 +20,7 @@ The system operates on low power and is designed for **outdoor conditions** with
 |------------------|------------|-----------|-------------------|----------------------------------------|
 | **JSN-SR04T**     |  Yes     | 20–600 cm | Low               | Suitable for outdoor and submerged environments |
 | HC-SR04          |  No      | 2–400 cm  | Low               | Very common but not waterproof         |
-| A02YYUW          |  Yes     | 3–450 cm  | Low-Med           | Slightly better accuracy, costlier     |
+| A02YYUW          |  Yes     | 3–450 cm  | Low-Med           | Slightly better accuracy, not in Local market|
 | MB7389 MaxBotix  | Yes     | 30–500 cm | Low               | Industrial-grade, expensive            |
 
 > 📌 **Chosen**: `JSN-SR04T`  
