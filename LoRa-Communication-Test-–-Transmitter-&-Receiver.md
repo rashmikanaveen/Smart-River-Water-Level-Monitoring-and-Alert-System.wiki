@@ -1,1 +1,76 @@
-LoRa Communication Test – Transmitter & Receiver
+###  Setup:
+- **Board**: ESP32 DevKit
+- **LoRa Module**: Ra-02 SX1278
+- **Libraries**: RadioHead or LoRa.h
+- **Connection**: SPI (MOSI, MISO, SCK, NSS, RESET, DIO0)
+
+###  Wiring:
+| ESP32 Pin | LoRa Module Pin |
+|-----------|-----------------|
+| 5V        | VCC             |
+| GND       | GND             |
+| 18        | SCK             |
+| 23        | MOSI            |
+| 19        | MISO            |
+| 5         | NSS / CS        |
+| 14        | RESET           |
+| 26        | DIO0            |
+
+
+
+##  Test Case: LoRa Transmitter Test
+
+###  Objective:
+Verify that the ESP32-based LoRa transmitter is sending packets correctly.
+
+
+
+###  Serial Monitor Output:
+```
+------------------------
+Sending: Hello from RA02! Packet #1
+Packet sent successfully
+------------------------
+Sending: Hello from RA02! Packet #2
+Packet sent successfully
+------------------------
+Sending: Hello from RA02! Packet #3
+Packet sent successfully
+------------------------
+
+```
+
+---
+##  Test Case: LoRa Receiver Test
+
+###  Objective:
+Verify that the ESP32 LoRa receiver is receiving packets and displaying them over Serial.
+
+###  Setup:
+- **Board**: ESP32 DevKit
+- **LoRa Module**: Ra-02 SX1278
+- **Same wiring as transmitter**
+
+
+
+###  Serial Monitor Output:
+
+```
+=== PACKET RECEIVED ===
+Message: Hello from RA02! Packet #2
+RSSI: -67 dBm
+SNR: 10.50 dB
+Packet Size: 26 bytes
+=======================
+=== PACKET RECEIVED ===
+Message: Hello from RA02! Packet #3
+RSSI: -68 dBm
+SNR: 9.75 dB
+Packet Size: 26 bytes
+=======================
+
+```
+
+---
+###  Circuit:
+![LoRa Receiver Setup](./images/lora_receiver.jpg)
