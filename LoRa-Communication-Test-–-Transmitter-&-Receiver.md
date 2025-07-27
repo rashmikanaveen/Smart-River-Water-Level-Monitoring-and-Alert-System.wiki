@@ -18,12 +18,15 @@
 
 
 
+<img src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/LoRaTest1.jpg?raw=true" alt="LoRa Receiver Setup" width="400"/> 
+
+---
 ##  Test Case: LoRa Transmitter Test
 
 ###  Objective:
 Verify that the ESP32-based LoRa transmitter is sending packets correctly.
 
-
+[ View Transmitter  Code on GitHub](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/firmware/test-cases/LoRaTransmitter/LoRaTransmitter.ino)
 
 ###  Serial Monitor Output:
 ```
@@ -46,12 +49,10 @@ Packet sent successfully
 ###  Objective:
 Verify that the ESP32 LoRa receiver is receiving packets and displaying them over Serial.
 
-###  Setup:
-- **Board**: ESP32 DevKit
-- **LoRa Module**: Ra-02 SX1278
-- **Same wiring as transmitter**
 
 
+
+[ View Receiver Code on GitHub](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/tree/main/firmware/test-cases/LoRaReceiver)
 
 ###  Serial Monitor Output:
 
@@ -71,6 +72,4 @@ Packet Size: 26 bytes
 
 ```
 
----
-###  Circuit:
-![LoRa Receiver Setup](./images/lora_receiver.jpg)
+
