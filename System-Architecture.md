@@ -11,11 +11,11 @@ The architecture consists of two main hardware units: the **Sensor Node** and th
 
 ### Sensor Node
 
-The Sensor Node is deployed near the river and includes an ultrasonic sensor and a temperature sensor connected to a microcontroller (ESP32). The ultrasonic sensor measures the distance from the sensor to the water surface, and the temperature sensor helps compensate for any environmental impact on the ultrasonic readings. The calculated water level (relative to the sensor) is transmitted via a LoRa RA-02 module to the Gateway Node. Each Sensor Node has a unique ID embedded in its data payload, allowing the backend to distinguish between multiple units. The frontend allows users to rename or label units (e.g., based on location) for easier identification.
+The Sensor Node is deployed near the river and includes an ultrasonic sensor and a temperature sensor connected to a microcontroller (ESP32). The ultrasonic sensor measures the distance from the sensor to the water surface, and the temperature sensor helps compensate for any environmental impact on the ultrasonic readings. The calculated water level (relative to the sensor) is transmitted via a LoRa RA-02 module to the Gateway Node. Each Sensor Node has a unique ID embedded in its data payload, allowing the backend to distinguish between multiple units. The frontend allows users to rename or label units (based on location) for easier identification.
 
 ### Gateway Node
 
-The Gateway Node receives data from multiple Sensor Nodes using a LoRa module connected to another microcontroller. This microcontroller is also equipped with Wi-Fi and acts as a bridge, forwarding the received data to an MQTT broker over Wi-Fi using the MQTT protocol.
+The Gateway Node receives data from  Sensor Node using a LoRa module connected to another microcontroller. This microcontroller is also equipped with Wi-Fi and acts as a bridge, forwarding the received data to an MQTT broker over Wi-Fi using the MQTT protocol.
 
 ### Backend System
 
@@ -31,7 +31,7 @@ The backend also compares the current water level to predefined thresholds. If t
 - Receive alerts and notifications if the level exceeds safe limits.
 - View historical data and trends using charts.
 
-## Data Flow Summary
+## Data Flow 
 
 1. **Sensor Node** reads ultrasonic and temperature values.
 2. Computes water level relative to sensor.
@@ -40,5 +40,12 @@ The backend also compares the current water level to predefined thresholds. If t
 5. **Backend (FastAPI)** receives MQTT data, processes it, stores it, and sends alerts.
 6. **Web App** displays real-time and historical data, allows configuration, and manages alerts.
 
+
+
+## Future Improvements
+
+- Automatic detection and learning of normal levels using historical averages.
+- Data analytics dashboards for visualizing long-term trends.
+- Integration with flood prediction systems.
 
 
