@@ -7,7 +7,7 @@
 ###  Wiring:
 | ESP32 Pin | LoRa Module Pin |
 |-----------|-----------------|
-| 5V        | VCC             |
+| 3.3V        | VCC             |
 | GND       | GND             |
 | 18        | SCK             |
 | 23        | MOSI            |
