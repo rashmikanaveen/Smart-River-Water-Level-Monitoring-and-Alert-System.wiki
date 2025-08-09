@@ -1,4 +1,4 @@
-System Architecture![system-architecture](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/system-higiLevel_architecture.png)
+System Architecture![system-architecture](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/system-higiLevel_architecture.svg)
 
 
 ## Overview
