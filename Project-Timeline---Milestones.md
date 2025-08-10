@@ -2,18 +2,26 @@
 This section outlines the 12-week project execution plan for the **Smart River Water Level Monitoring & Alert System**. It follows a systematic progression from research and planning to implementation and final deployment.
 
 ---
-
-| **Week**  | **Tasks** |
-|-----------|-----------|
-| **Week 1** | Finalize the project idea and use case. Define high-level objectives (e.g., monitor water level, trigger alerts, transmit data to cloud). |
-| **Week 2** | Refer to online resources and read 2–3 key research papers on river water monitoring using wireless communication. Identify essential components (e.g., ultrasonic sensor, ESP32, LoRa/cellular modules). |
-| **Week 3** | Compare sensor options (ultrasonic vs. pressure vs. float), and communication modules (LoRa vs. NB-IoT vs. GSM). Finalize the most appropriate components based on range, power, and cost. |
-| **Week 4** | Test the basic functionality of each component separately (sensor readings, module connectivity). Prepare alternative options if issues arise. |
-| **Week 5** | Design simple circuit diagrams and connections. Begin hardware integration of sensor with MCU. |
-| **Week 6** | Develop threshold-based water level classification (LOW, MEDIUM, HIGH). Simulate sensor values and test buzzer/alert response. |
-| **Week 7** | Write modular Arduino/ESP32 code for sensor reading, level classification, and output triggers. |
-| **Week 8** | Integrate communication module (LoRa or cellular). Test basic data transmission to receiver/cloud endpoint. |
-| **Week 9** | Connect system to cloud (e.g., Firebase, ThingSpeak). Start data logging and online dashboard visualization. |
-| **Week 10** | Analyze power consumption of sensor, MCU, and communication module. Plan basic power optimization (e.g., deep sleep). |
-| **Week 11** | Field test the full system near a water source. Collect real-world data and test alert response. |
-| **Week 12** | Final documentation and report preparation. Add GitHub README, system diagram, images, and performance summary. |
+1. **Week 1:** Finalize the project idea and use case. Define high-level objectives (e.g., monitor water level, trigger alerts, transmit data to cloud).  
+2. **Week 2:** Research 2–3 key papers and online resources on river water monitoring with wireless communication. Identify essential components (e.g., ultrasonic sensor, ESP32, LoRa/cellular modules).  
+3. **Week 3:** Compare sensor types (ultrasonic, pressure, float) and communication options (LoRa, NB-IoT, GSM). Finalize components based on range, power, and cost considerations.  
+4. **Week 4:** Test each component separately (sensor readings, module connectivity). Apply a Kalman filter to stabilize JSN-SR04T readings. Develop a frontend (Next.js) and backend (FastAPI) with WebSocket support for real-time data visualization. Prepare backup hardware/software options if issues occur.  
+5. **Week 5:** Design circuit diagrams and begin hardware integration.  
+   - Sensor unit  
+     - Get values from Ultrasonic sensor, Temperature sensor and send through LoRa  
+   - Gateway unit  
+     - Get data from LoRa and format and send to the server through WiFi using MQTT  
+   - Microcontroller unit (MCU)  
+     - Wiring and programming basics  
+   - Communication module  
+     - LoRa module wiring and testing  
+   - Power supply  
+     - Design and testing  
+   - Make spiderweb graph and compare communication methods to apply to system for sending data from sensor unit  
+6. **Week 6:** Identify pros and cons of communication methods that are going to use in the system , choose and research the most optimal solutions, and adapt the system accordingly.  
+7. **Week 7:** Implement threshold-based water level classification (LOW, MEDIUM, HIGH). Simulate readings and test buzzer/alert responses.  
+8. **Week 8:** Integrate the communication module (LoRa or cellular) and test data transmission to the receiver/cloud.  
+9. **Week 9:** Connect the system to the cloud. Begin real-time data logging and online dashboard visualization.  
+10. **Week 10:** Measure power consumption of all components. Implement basic optimizations (e.g., deep sleep mode).  
+11. **Week 11:** Conduct field testing near a water source. Collect real-world readings and verify alert mechanisms.  
+12. **Week 12:** Prepare final documentation and report. Add GitHub README, system diagram, photos, and performance summary.  
