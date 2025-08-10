@@ -40,25 +40,6 @@ Implementing a backend layer brings several important benefits to our system:
 
 ---
 
-## State Diagrams
-
-### Sensor Unit State Diagram
-
-![Sensor Unit](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/State%20Diagrams/Sensor%20Unit%20State%20Diagram.svg)
-
-### Gateway Unit State Diagram
-
-![Gateway Unit](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/State%20Diagrams/Gateway%20Unit%20State%20Diagram.svg)
-
-### Backend Server State Diagram
-
-![Backend Server State Diagram](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/State%20Diagrams/Backend%20Server%20State%20Diagram.svg)
-
-### Frontend State Diagram
-
-![Frontend State Diagram](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/State%20Diagrams/Frontend%20State%20Diagram.svg)
-
----
 ## LoRa Limitations on Real-time Communication
 
 During development, we found that LoRa’s low bandwidth and latency make it unsuitable for true real-time data streaming. Hence, data transmissions occur at intervals of approximately **30 seconds to 1 minute**, which balances power consumption and monitoring needs. Real-time alerts are generated based on this data update frequency.
