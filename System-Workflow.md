@@ -1,5 +1,12 @@
-System Workflow
+## System Workflow
 
+1. The sensor unit measures water level and temperature.  
+2. Data is transmitted via LoRa to the gateway unit.  
+3. The gateway connects to WiFi and sends formatted data to the backend via MQTT.  
+4. The backend processes and stores the data, then pushes updates to the frontend via WebSockets.  
+5. The frontend displays real-time water level and alerts the user as needed.
+
+---
 
 
 ## State Diagrams
