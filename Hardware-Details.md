@@ -7,6 +7,7 @@ The hardware of the **Smart River Water Level Monitoring & Alert System** consis
 - **Temperature Sensor (DS18B20)** – Optional: used for environmental monitoring.
 - **LoRa Modules (RA-02 433MHz)** – For long-range wireless communication.
 - **ESP32 Boards** – One at the **Monitoring Unit (riverside)** and one at the **Gateway Unit (data receiver/cloud uplink)**.
+- **3.7V 18650 Li-ion Rechargeable Batteries** 
 
 The system operates on low power and is designed for **outdoor conditions** with **reliable communication** and **modular expandability**.
 
@@ -77,8 +78,4 @@ The system operates on low power and is designed for **outdoor conditions** with
 
 ---
 
-###  Final Hardware Architecture Diagram
 
-> _Include a diagram here_ (e.g., `hardware/wiring_diagram.png`)
-
----
