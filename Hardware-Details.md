@@ -80,4 +80,10 @@ The system operates on low power and is designed for **outdoor conditions** with
 
 
 ### Circuit Diagram
+
+![Gateway Unit Schematic](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/schematic%20diagrams/Gateway%20Unit%20Schematic.png)
+
+![Sensor Unit Schematic](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/schematic%20diagrams/Sensor%20Unit%20Schematic.png)
+
+
 ### Assembled Circuit on Dot Board
