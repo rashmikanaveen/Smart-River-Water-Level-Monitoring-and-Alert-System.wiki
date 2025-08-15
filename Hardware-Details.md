@@ -79,3 +79,5 @@ The system operates on low power and is designed for **outdoor conditions** with
 ---
 
 
+### Circuit Diagram
+### Assembled Circuit on Dot Board
