@@ -77,4 +77,4 @@ The system operates on low power and is designed for **outdoor conditions** with
 - **Gateway Unit**: Powered via wall adapter or USB power
 
 ---
-
+# [Circuit Diagrams and Assembled Circuits on Dot Board](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Circuit-Diagrams-and-Assembled-Circuits-on-Dot-Board)
