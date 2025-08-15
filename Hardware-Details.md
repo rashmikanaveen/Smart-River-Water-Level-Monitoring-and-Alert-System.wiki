@@ -1,4 +1,7 @@
 
+### [🛠 Circuit Diagrams and Assembled Circuits on Dot Board](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Circuit-Diagrams-and-Assembled-Circuits-on-Dot-Board)
+
+---
 ### 📐 Overview
 
 The hardware of the **Smart River Water Level Monitoring & Alert System** consists of the following key components:
@@ -76,5 +79,4 @@ The system operates on low power and is designed for **outdoor conditions** with
 - **Monitoring Unit**: Powered via battery + solar (planned future addition)
 - **Gateway Unit**: Powered via wall adapter or USB power
 
----
-# [Circuit Diagrams and Assembled Circuits on Dot Board](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Circuit-Diagrams-and-Assembled-Circuits-on-Dot-Board)
+
