@@ -7,6 +7,7 @@
 7. ## [Project Timeline / Milestones](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Project-Timeline---Milestones)
 8. ## [Comparison with Existing Solutions](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Comparison-with-Existing-Solutions)
 9. ## [Safety & Reliability Considerations](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Safety-&-Reliability-Considerations)
-10. ## [References](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/References)
-11. ## [Future Improvements](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Future-Improvements)
+10. ## [Cost Estimate & Bill of Materials](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Cost-Estimate-&-Bill-of-Materials)
+11. ## [References](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/References)
+12. ## [Future Improvements](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Future-Improvements)
 
