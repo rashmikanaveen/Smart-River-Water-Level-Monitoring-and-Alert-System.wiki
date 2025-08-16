@@ -3,11 +3,17 @@ This section outlines the 12-week project execution plan for the **Smart River W
 
 ---
 
-1. **Week 1:** Finalize the project idea and use case. Define high-level objectives (e.g., monitor water level, trigger alerts, transmit data to cloud).  
-2. **Week 2:** Research 2–3 key papers and online resources on river water monitoring with wireless communication. Identify essential components (e.g., ultrasonic sensor, ESP32, LoRa/cellular modules).  
-3. **Week 3:** Compare sensor types (ultrasonic, pressure, float) and communication options (LoRa, NB-IoT, GSM). Finalize components based on range, power, and cost considerations.  Create a spiderweb graph to compare communication methods for sending data from the sensor unit. 
-4. **Week 4:** Test each component separately (sensor readings, module connectivity). Apply a Kalman filter to stabilize JSN-SR04T readings. Develop a frontend (Next.js) and backend (FastAPI) with WebSocket support for real-time data visualization. Instead of using a 2.4 GHz antenna for the LoRa module, use a 433 MHz antenna and check signal strength at various distances.  
-5. **Week 5:** Design circuit diagrams and begin hardware integration and test sensor unit.  
+## Week 1
+Finalize the project idea and use case. Define high-level objectives (e.g., monitor water level, trigger alerts, transmit data to cloud).  
+
+## Week 2 
+ Research 2–3 key papers and online resources on river water monitoring with wireless communication. Identify essential components (e.g., ultrasonic sensor, ESP32, LoRa/cellular modules).  
+## Week 3 
+Compare sensor types (ultrasonic, pressure, float) and communication options (LoRa, NB-IoT, GSM). Finalize components based on range, power, and cost considerations.  Create a spiderweb graph to compare communication methods for sending data from the sensor unit. 
+## Week 4
+ Test each component separately (sensor readings, module connectivity). Apply a Kalman filter to stabilize JSN-SR04T readings. Develop a frontend (Next.js) and backend (FastAPI) with WebSocket support for real-time data visualization. Instead of using a 2.4 GHz antenna for the LoRa module, use a 433 MHz antenna and check signal strength at various distances.  
+## Week 5
+ Design circuit diagrams and begin hardware integration and test sensor unit.  
    - **Sensor unit:**  
      - Collect values from the ultrasonic sensor and temperature sensor and send data through LoRa.  
    - **Gateway unit:**  
