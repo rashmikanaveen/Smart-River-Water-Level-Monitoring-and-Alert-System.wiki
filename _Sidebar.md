@@ -1,7 +1,7 @@
 1. ## [Project Overview](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Project-Overview)
 2. ## [System Architecture](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/System-Architecture)
 3. ## [Hardware Details](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Hardware-Details)
-4. ## [Sensor Testing & Validation](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Sensor-Testing-&-Validation)
+4. ## [Testing ](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Testing)
 5. ## [Software Architecture](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Software-Architecture)
 6. ## [System Workflow](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/System-Workflow)
 7. ## [Project Timeline / Milestones](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Project-Timeline---Milestones)
