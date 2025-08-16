@@ -27,7 +27,7 @@
   </div>
   <div>
   <h5>Assembled Circuit</h5>
-  <img src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/Assembled%20Circuit%20on%20Dot%20Board/Sensor%20Unit.png" width="45%" />
+  <img src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/Assembled%20Circuit%20on%20Dot%20Board/Sensor%20Unit.jpg" width="45%" />
   </div>
 </p>
 
