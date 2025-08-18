@@ -5,7 +5,7 @@ This section outlines the 12-week project execution plan for the **Smart River W
 
 ## Week 1
 Finalize the project idea and use case. Define high-level objectives (e.g., monitor water level, trigger alerts, transmit data to cloud).  
-
+---
 ## Week 2 
  Research 2–3 key papers and online resources on river water monitoring with wireless communication. Identify essential components (e.g., ultrasonic sensor, ESP32, LoRa/cellular modules).  
 ## Week 3 
