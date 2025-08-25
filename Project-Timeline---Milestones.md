@@ -30,16 +30,17 @@ Compare sensor types (ultrasonic, pressure, float) and communication options (Lo
     
 ## Week 6
 - Create simple enclosures for sensor and gateway units.  
-- Implement battery monitoring to measure voltage/percentage.  
-- Integrate backend calculations:  
-  - Compute normal water level (average or simple weighted method).  
-  - Detect rising/falling water levels.  
+- creates APIs to set and get units
+
   
 
 ## Week 7
+- Implement battery monitoring to measure voltage/percentage. 
+- Integrate backend some calculations:  
+  - Compute normal water level (average or simple weighted method).  
+  - Detect rising/falling water levels.  
 - Implement threshold-based water level classification (LOW, MEDIUM, HIGH).  
 - Trigger frontend notifications.
-- Test buzzer/alert responses.  
 - Begin database design for storing units, water levels, timestamps, and other relevant data.
 
 ## Week 8
