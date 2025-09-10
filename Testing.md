@@ -3,5 +3,5 @@
 3. ### [Sensor Integration ‐ Ultrasonic Temperature](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Sensor-Integration-%E2%80%90-Ultrasonic---Temperature)
 4. ### [LoRa Communication Test – Transmitter & Receiver](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/LoRa-Communication-Test-%E2%80%93-Transmitter-&-Receiver)
 5. ### [Water Tank Experiment](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Water-Tank-Experiment)
-
+6. ### [Real Environment Deployment Test – River Installation](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Real-Environment-Deployment-Test-%E2%80%93-River-Installation)
 
