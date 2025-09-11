@@ -52,6 +52,7 @@ Compare sensor types (ultrasonic, pressure, float) and communication options (Lo
 - Connect system to cloud.  
 - Enable real-time data logging and dashboard visualization with alerts.  
 - Refine backend calculations and database updates.
+- backend calculations
 
 ## Week 10
 - Measure power consumption of all components.  
