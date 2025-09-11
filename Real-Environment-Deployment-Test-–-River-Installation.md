@@ -12,6 +12,10 @@ The objective was to evaluate the performance of the system in a **real-world en
 
 ### 📸 Setup Pictures
 
+
+- prototype of sensor-unit with it's stand
+<img src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/Real%20Environment%20Deployment%20Test/unit.jpg" width="35%">
+
 - pictures of the unit fixed in the river  
 <p float="left">
   <img  src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/Real%20Environment%20Deployment%20Test/unit%20fixed%20in%20the%20river%201.jpg" width="55%" />
