@@ -47,6 +47,7 @@ Compare sensor types (ultrasonic, pressure, float) and communication options (Lo
 ## Week 8
 - Fully integrate communication module and ensure reliable data transmission to receiver/cloud.  
 - Add functionality to support multiple sensor units.
+- circuit for measure  Battery level
 
 ## Week 9
 - Connect system to cloud.  
