@@ -42,6 +42,7 @@ Compare sensor types (ultrasonic, pressure, float) and communication options (Lo
 - Implement threshold-based water level classification (LOW, MEDIUM, HIGH).  
 - Trigger frontend notifications.
 - Begin database design for storing units, water levels, timestamps, and other relevant data.
+- Real Environment Deployment Test – River Installation
 
 ## Week 8
 - Fully integrate communication module and ensure reliable data transmission to receiver/cloud.  
