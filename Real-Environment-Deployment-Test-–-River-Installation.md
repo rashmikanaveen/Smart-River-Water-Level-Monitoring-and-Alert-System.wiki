@@ -28,6 +28,21 @@ The objective was to evaluate the performance of the system in a **real-world en
 
 ---
 
+## Graphical Representation of Results
+
+- Distance vs Time (water level relative to sensor)
+
+<p float="left">
+  <img  src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/Real%20Environment%20Deployment%20Test/graphs/Distance_1.png" width="45%" />
+  <img src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/Real%20Environment%20Deployment%20Test/graphs/Distance_2.png" width="45%" />
+</p>
+
+- Temperature vs Time
+<img src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/Real%20Environment%20Deployment%20Test/graphs/Temp.png" width="50%">
+
+- Distance & Temperature vs Time
+<img src="https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/blob/main/assets/Real%20Environment%20Deployment%20Test/graphs/Temp_DIstance.png" width="50%">
+
 ### Observations
 - Sensor captured consistent water-level values.  
 - LoRa successfully transmitted data to the gateway without interruption.  
