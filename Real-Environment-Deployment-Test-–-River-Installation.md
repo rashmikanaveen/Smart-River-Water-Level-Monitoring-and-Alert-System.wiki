@@ -55,5 +55,11 @@ The objective was to evaluate the performance of the system in a **real-world en
 
 ### Conclusion
 The real environment deployment verified that the **end-to-end system works as intended**:
-- Data successfully flows from sensor → gateway → database → frontend.  
+- Data successfully flows from 
+```
+sensor → gateway → backend → frontend.
+                      |
+                   database
+
+```  
  
