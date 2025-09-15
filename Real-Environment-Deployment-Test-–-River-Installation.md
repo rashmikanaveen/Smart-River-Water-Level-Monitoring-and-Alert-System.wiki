@@ -60,6 +60,5 @@ The real environment deployment verified that the **end-to-end system works as i
 sensor → gateway → backend → frontend.
                       |
                    database
-
 ```  
  
