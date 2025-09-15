@@ -1,7 +1,7 @@
 
 ## [Circuit Diagrams and Assembled Circuits on Dot Board](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Circuit-Diagrams-and-Assembled-Circuits-on-Dot-Board)
 
-## [Sensor Selection and Comparison](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Sensor-Selection-and-Comparison)
+## [Components Selection and Comparison](https://github.com/rashmikanaveen/Smart-River-Water-Level-Monitoring-and-Alert-System/wiki/Components-Selection-and-Comparison)
 ---
 
 
