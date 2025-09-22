@@ -7,7 +7,7 @@ This implementation provides a compact binary data format with CRC error detecti
 ### Data Flow Architecture
 ```
 ┌─────────────────┐    LoRa Radio    ┌─────────────────┐      WiFi/mqtt    ┌─────────────────┐
-│   Sensor Unit   │ ◄─────────────►  │  Gateway Unit   │ ◄───────────────► │   MQTT Broker   │
+│   Sensor Unit   │  ─────────────►  │  Gateway Unit   │ ◄───────────────► │       Web       │
 │                 │   Binary/JSON    │                 │      JSON         │                 │
 │ ┌─────────────┐ │     433MHz       │ ┌─────────────┐ │                   │ ┌─────────────┐ │
 │ │  Sensors    │ │                  │ │    LoRa     │ │                   │ │   Backend   │ │
