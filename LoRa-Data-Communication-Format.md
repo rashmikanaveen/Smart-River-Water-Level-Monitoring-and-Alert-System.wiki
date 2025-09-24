@@ -11,7 +11,7 @@ This implementation provides a compact binary data format with CRC error detecti
 │                 │   Binary/JSON    │                 │      JSON         │                 │
 │ ┌─────────────┐ │     433MHz       │ ┌─────────────┐ │                   │ ┌─────────────┐ │
 │ │  Sensors    │ │                  │ │    LoRa     │ │                   │ │   Backend   │ │
-│ │ ─ Distance  │ │                  │ │    WiFi     │ │                   │ │   Server    │ │
+│ │ ─ Distance  │ │                  │ │    WiFi     │ │                   │ │     UI      │ │
 │ │ ─ Temp      │ │                  │ │ Data Proc   │ │                   │ │   Database  │ │
 │ │ ─ Battery   │ │                  │ └─────────────┘ │                   │ └─────────────┘ │
 │ └─────────────┘ │                  └─────────────────┘                   └─────────────────┘
