@@ -6,16 +6,16 @@ This implementation provides a compact binary data format with CRC error detecti
 
 ### Data Flow Architecture
 ```
-┌─────────────────┐    LoRa Radio    ┌─────────────────┐      WiFi/mqtt    ┌─────────────────┐
-│   Sensor Unit   │  ─────────────►  │  Gateway Unit   │ ◄───────────────► │       Web       │
-│                 │   Binary/JSON    │                 │      JSON         │                 │
-│ ┌─────────────┐ │     433MHz       │ ┌─────────────┐ │                   │ ┌─────────────┐ │
-│ │  Sensors    │ │                  │ │    LoRa     │ │                   │ │   Backend   │ │
-│ │ ─ Distance  │ │                  │ │    WiFi     │ │                   │ │     UI      │ │
-│ │ ─ Temp      │ │                  │ │ Data Proc   │ │                   │ │   Database  │ │
-│ │ ─ Battery   │ │                  │ └─────────────┘ │                   │ └─────────────┘ │
-│ └─────────────┘ │                  └─────────────────┘                   └─────────────────┘
-└─────────────────┘                                                        
+┌───────────────┐              ┌───────────────┐           ┌───────────────┐
+│  Sensor Unit  │  LoRa Radio  │  Gateway Unit │ WiFi/mqtt │      Web      │
+│┌─────────────┐│─────────────►│               │◄────────► │               │
+││  Sensors    ││ Binary/JSON  │┌─────────────┐│   JSON    │┌─────────────┐│
+││ ─ Distance  ││   433MHz     ││    LoRa     ││           ││   Backend   ││
+││ ─ Temp      ││              ││    WiFi     ││           ││     UI      ││
+││ ─ Battery   ││              ││ Data Proc   ││           ││   Database  ││
+│└─────────────┘│              │└─────────────┘│           │└─────────────┘│
+└───────────────┘              └───────────────┘           └───────────────┘
+                                                       
 ```
 
 ### Binary Packet Structure (9 bytes)
